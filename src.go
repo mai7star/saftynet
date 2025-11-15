@@ -1,4 +1,4 @@
-package saftynet
+package safetynet
 
 import (
 	"encoding/json"

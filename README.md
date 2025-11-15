@@ -1,11 +1,11 @@
-# SaftyNet
+# SafetyNet
 
 ```
 func DoSomething() (err error) {
-    defer saftynet.Rescue(&err)
+    defer safetynet.Rescue(&err)
 
     ...
-    panic("Ta-da!") // catched by saftynet.Rescue and converted to PanicError.
+    panic("Ta-da!") // catched by safetynet.Rescue and converted to PanicError.
     ...
 }
 

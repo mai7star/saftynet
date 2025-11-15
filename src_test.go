@@ -1,4 +1,4 @@
-package saftynet
+package safetynet
 
 import (
 	"encoding/json"
@@ -94,8 +94,8 @@ func TestFormat(t *testing.T) {
 
 	str := perr.String()
 	expecteds := []string{
-		"github.com/mai7star/saftynet.mayPanic()\n\t\tgithub.com/mai7star/saftynet/src_test.go:21",
-		"github.com/mai7star/saftynet.TestFormat()\n\t\tgithub.com/mai7star/saftynet/src_test.go:92\n",
+		"github.com/mai7star/safetynet.mayPanic()\n\t\tgithub.com/mai7star/safetynet/src_test.go:21",
+		"github.com/mai7star/safetynet.TestFormat()\n\t\tgithub.com/mai7star/safetynet/src_test.go:92\n",
 	}
 	for _, expected := range expecteds {
 		assert.Contains(t, str, expected)
@@ -108,8 +108,8 @@ func TestMarshalJSON(t *testing.T) {
 
 	json, _ := json.Marshal(perr)
 	expecteds := []string{
-		`{"file":"github.com/mai7star/saftynet/src_test.go()","line":21,"func":"github.com/mai7star/saftynet.mayPanic"}`,
-		`{"file":"github.com/mai7star/saftynet/src_test.go()","line":106,"func":"github.com/mai7star/saftynet.TestMarshalJSON"`,
+		`{"file":"github.com/mai7star/safetynet/src_test.go()","line":21,"func":"github.com/mai7star/safetynet.mayPanic"}`,
+		`{"file":"github.com/mai7star/safetynet/src_test.go()","line":106,"func":"github.com/mai7star/safetynet.TestMarshalJSON"`,
 	}
 	for _, expected := range expecteds {
 		assert.Contains(t, string(json), expected)

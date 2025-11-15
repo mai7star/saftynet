@@ -1,4 +1,4 @@
-module github.com/mai7star/saftynet
+module github.com/mai7star/safetynet
 
 go 1.25.2
 
